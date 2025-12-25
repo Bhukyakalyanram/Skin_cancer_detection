@@ -1,0 +1,58 @@
+# ---- Python Bytecode ----
+__pycache__/
+*.py[cod]
+
+# ---- Virtual Environments ----
+env/
+venv/
+.venv/
+skin_cancer_env/
+
+# ---- DATA (your real dataset) ----
+melanoma_cancer_dataset/
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.xlsx
+*.zip
+*.tar
+*.tar.gz
+
+# ---- Model Outputs / Checkpoints ----
+checkpoints/
+models/
+runs/
+outputs/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.joblib
+*.onnx
+*.pb
+
+# ---- Logs ----
+logs/
+wandb/
+mlruns/
+tensorboard/
+events.*
+
+# ---- Cache ----
+cache/
+*.cache
+*.pickle
+*.pkl
+
+# ---- IDE junk ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Build ----
+build/
+dist/
+*.egg-info/
